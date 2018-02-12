@@ -1,0 +1,1 @@
+Developer & Maintained by Novnik Limited - info@novnik.com 
