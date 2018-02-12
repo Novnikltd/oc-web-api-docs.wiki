@@ -2,6 +2,7 @@
 
 ### API
 1. [[Introduction & Setup|Introduction-&-Setup]]
+1. [[Users API|Introduction-&-Setup]]
 
 ### API
 1. [[Users API|Users-API]]
