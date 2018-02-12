@@ -4,9 +4,9 @@ The Actors API allows you to access Opencinemas Actors database.
 GET /actors
 Returns a [[Paged Result]] containing the list of Actors.
 #### Filters
-"Name" - String  - "John Smith"
-"Sex"  - String  - Either "M" or "F"
-"birth_date" - String - In yyyy-mm-dd format
+- "Name" - String  - "John Smith"
+- "Sex"  - String  - Either "M" or "F"
+- "birth_date" - String - In yyyy-mm-dd format
 
 ### Get an Actor By ID
 GET /actors/get/:id
