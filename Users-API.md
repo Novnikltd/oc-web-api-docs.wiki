@@ -38,7 +38,6 @@ POST /users/update/:id
 
 Ensure that all of the fields below are sent alongside with the request. 
 
-The following fields can be updated
 - "fname" - String - Users first name
 - "lname" - String - Users last name
 - "newPassword" - String - The password which is to be hashed
