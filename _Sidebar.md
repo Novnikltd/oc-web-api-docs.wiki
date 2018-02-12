@@ -2,7 +2,7 @@
 
 ### API
 1. [[Introduction & Setup|Home]]
-1. [[How to user Filters|Using-Filters]]
+1. [[How to use Filters|Using-Filters]]
 
 ### API
 1. [[Users API|Users-API]]
