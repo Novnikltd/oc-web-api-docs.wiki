@@ -4,9 +4,9 @@ The Directors API allows you to access Opencinemas Directors database.
 GET /directors
 Returns a [[Paged Result]] containing the list of Directors.
 #### Filters
-"Name" - String  - "John Smith"
-"Sex"  - String  - Either "M" or "F"
-"birth_date" - String - In yyyy-mm-dd format
+- "Name" - String  - "John Smith" 
+- "Sex"  - String  - Either "M" or "F"
+- "birth_date" - String - In yyyy-mm-dd format
 
 ### Get an Actor By ID
 GET /directors/get/:id
