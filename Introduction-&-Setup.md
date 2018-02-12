@@ -2,7 +2,9 @@ The Web API is a new REST based interface to key parts of the Opencinema Server 
 
 1. [Authorization](#authorization)  
 1. [Status Codes](#status-codes)  
+1. [Contact Support](#contact-support)  
 
+# Authorization
 Authorization is done using the standard HTTP `Authorization` header. There are two authorization schemes, both of which use the same format for a set of Opencinema credentials:
 
 `username:password`
@@ -56,4 +58,7 @@ if (response.StatusCode == 429) Thread.Sleep(Int32.Parse(response.Headers["Retry
 ```
 
 ## 5xx - Server-side error responses
-Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. Contact support@teamhaven.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
+Status codes in the range 500 - 599 indicate that an error occurred on the server while processing the request. Contact support@novnik.com for assistance and be sure to include the full HTTP request you are making, including the full URL, the HTTP verb, the Authorization and Accept headers, and the body content.
+
+# Contact Support
+If you run into issues, need additional filters or functionality to build you application please contact info@novnik.com. If you run into issues please ensure that you fully document the issue. 
