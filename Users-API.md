@@ -18,6 +18,36 @@ Returns a [[Paged Result]] containing the list of Actors.
 ### Get a User By ID
 GET /users/get/:id
 
+### Update a User
+PATCH /users/create
+
+In order to update a user, the 'fname' is required at minimum. You cannot update a user without sending this field.
+
+The following fields can be updated
+- "fname" - String - Users first name
+- "lname" - String - Users last name
+- "dob" - Users date of birth in yyyy-mm-dd format
+- "email" - String - Users email
+- "phone" - Numeric - Users phone number
+- "city" - String - Users city
+- "country" - String - Users country 
+- "authorised" - Integer (0,1) - 0 if the user has not authenticated his account yet, 1 if he has.
+
+### Update a User
+POST /users/update/:id
+
+Ensure that all of the fields below are sent alongside with the request. 
+
+The following fields can be updated
+- "fname" - String - Users first name
+- "lname" - String - Users last name
+- "newPassword" - String - The password which is to be hashed
+- "dob" - Users date of birth in yyyy-mm-dd format
+- "email" - String - Users email
+- "phone" - Numeric - Users phone number
+- "city" - String - Users city
+- "country" - String - Users country 
+- "authorised" - Integer (0,1) - 0 if the user has not authenticated his account yet, 1 if he has.
 
 #### Response
 ```javascript
@@ -37,22 +67,3 @@ GET /users/get/:id
         "last_access": ""
     }
 }
-
-### Update a User
-PATCH /users/create
-
-In order to update a user, the 'fname' is required at minimum. You cannot update a user without sending this field.
-
-The following fields can be updated
-- "fname" - String - Users first name
-- "lname" - String - Users last name
-- "newPassword" - String - The password which is to be hashed
-- "dob" - Users date of birth in yyyy-mm-dd format
-- "email" - String - Users email
-- "phone" - Numeric - Users phone number
-- "city" - String - Users city
-- "country" - String - Users country 
-- "authorised" - Integer (0,1) - 0 if the user has not authenticated his account yet, 1 if he has.
-
-### Update a User
-POST /users/update/:id
