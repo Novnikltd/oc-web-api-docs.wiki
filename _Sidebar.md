@@ -1,7 +1,7 @@
 ## [[Overview|API]]
 
 ### API
-1. [[Introduction & Setup|Introduction-and-Setup]]
+1. [[Introduction & Setup|Home]]
 1. [[How to user Filters|Using-Filters]]
 
 ### API
