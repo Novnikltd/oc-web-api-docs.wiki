@@ -5,16 +5,19 @@ GET /users
 Returns a [[Paged Result]] containing the list of Actors.
 
 #### Filters
-"username" - String  - "John Smith" - LIKE OPERATION
-"username" - String  - "John Smith" - LIKE OPERATION
-"username" - String  - "John Smith" - LIKE OPERATION
-"username" - String  - "John Smith" - LIKE OPERATION
-"username" - String  - "John Smith" - LIKE OPERATION
-"Sex"  - String  - Either "M" or "F" - 
-"birth_date" - String - In yyyy-mm-dd format
+- "username" - String  - "John Smith" - LIKE OPERATION
+- "fname" - String  - "John" - LIKE OPERATION
+- "lname" - String  - "Smith" - LIKE OPERATION
+- "dob" - String  - "yyyy-mm-dd" - LIKE OPERATION
+- "email" - String  - "mike@test.com" - LIKE OPERATION
+- "phone" - Integer - "0712512525" - LIKE OPERATION
+- "city" - String  - "London" - LIKE OPERATION
+- "country" - String  - "United Kingdom" - LIKE OPERATION
+- "status" - Integer - "John Smith" - WHERE OPERATION
 
-### Get an Actor By ID
-GET /actors/get/:id
+### Get a User By ID
+GET /users/get/:id
+
 
 #### Response
 ```javascript
@@ -23,22 +26,33 @@ GET /actors/get/:id
     "code": 200,
     "messages": "common.SUCCESSFUL_REQUEST",
     "data": {
-        "id": 3187,
-        "name": "\tCharles Bonet",
-        "bio": null,
-        "sex": null,
-        "full_bio_link": "http://www.imdb.com/name/nm0094312",
-        "birth_date": null,
-        "birth_place": null,
-        "awards": null,
-        "image": null,
-        "imdb_id": "nm0094312",
-        "views": 0,
-        "tmdb_id": 150654,
-        "fully_scraped": 0,
-        "allow_update": 1,
-        "created_at": "2016-01-05 15:26:31",
-        "updated_at": "2016-01-05 15:26:31",
-        "temp_id": null
+        "id": 1,
+        "username": "goran",
+        "fname": "Goran",
+        "lname": "N.",
+        "email": "goran@novnik.com",
+        "phone": 447168060,
+        "city": "Cork",
+        "country": "Ireland",
+        "last_access": ""
     }
 }
+
+### Update a User
+PATCH /users/create
+
+In order to update a user, the 'fname' is required at minimum. You cannot update a user without sending this field.
+
+The following fields can be updated
+- "fname" - String - Users first name
+- "lname" - String - Users last name
+- "newPassword" - String - The password which is to be hashed
+- "dob" - Users date of birth in yyyy-mm-dd format
+- "email" - String - Users email
+- "phone" - Numeric - Users phone number
+- "city" - String - Users city
+- "country" - String - Users country 
+- "authorised" - Integer (0,1) - 0 if the user has not authenticated his account yet, 1 if he has.
+
+### Update a User
+POST /users/update/:id
